@@ -286,7 +286,7 @@ function tick() {
   st.classList.toggle('closed', !open);
   st.lastElementChild.textContent = open ? `Abierto ahora · hasta las ${fmt(CLOSE)}` : h < OPEN ? `Cerrado · abre hoy a las ${fmt(OPEN)}` : `Cerrado · abre mañana a las ${fmt(OPEN)}`;
   $('#vTitle').textContent = open ? 'Abiertos ahora mismo' : 'Ahora estamos cerrados';
-  $('#vSub').textContent = open ? `Hoy ${DAYS[d]} atendemos hasta las ${fmt(CLOSE)}` : `Volvemos a las ${fmt(OPEN)}. Reserva desde ya.`;
+  $('#vSub').textContent = open ? `Hoy ${DAYS[d]} atendemos hasta las ${fmt(CLOSE)}` : `Volvemos a las ${fmt(OPEN)} Reserva desde ya.`;
   document.querySelectorAll('#days span').forEach((s, i) => s.classList.toggle('today', i === d));
 }
 tick(); setInterval(tick, 30000);
