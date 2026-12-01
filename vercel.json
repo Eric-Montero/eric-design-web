@@ -39,6 +39,11 @@
       "source": "/food",
       "destination": "/demos/foodtruck-lovers/",
       "permanent": false
+    },
+    {
+      "source": "/elegant",
+      "destination": "/demos/elegant-barbershop/",
+      "permanent": false
     }
   ]
 }

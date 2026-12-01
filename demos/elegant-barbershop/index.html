@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ELEGANT Barbershop · Elevamos tu estilo (propuesta)</title>
+<meta name="description" content="Propuesta de página web de NovaPage para ELEGANT Barbershop: servicios, reservas por WhatsApp, horario en vivo y cómo llegar.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07080b">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Archivo'; src: url(fonts/archivo-latin-wdth-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: 'Hanken'; src: url(fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Hanken'; src: url(fonts/hanken-grotesk-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Hanken'; src: url(fonts/hanken-grotesk-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root {
+  --bg: #07080b;
+  --s1: #101219;
+  --s2: #171a24;
+  --line: #252a38;
+  --ink: #f4f6fb;
+  --muted: #a3abbe;
+  --blue: #2f9bff;
+  --red: #e3263a;
+  --wa: #25d366;
+  --head: 'Archivo', system-ui, sans-serif;
+  --body: 'Hanken', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.55 var(--body); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 8px; }
+.wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--head); font-weight: 800; font-stretch: 118%; text-transform: uppercase; line-height: .95; letter-spacing: -.01em; }
+.proposal { background: #fff; color: #0b0d14; font-size: 13.5px; text-align: center; padding: 7px 14px; line-height: 1.3; }
+
+/* poste de barbero */
+.pole { height: 10px; background: repeating-linear-gradient(-45deg, var(--red) 0 14px, #fff 14px 22px, var(--blue) 22px 36px, #fff 36px 44px); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 14px; border: 0; font-weight: 700; font-size: 16.5px; text-decoration: none; cursor: pointer; transition: transform .15s ease, filter .2s, box-shadow .2s; white-space: nowrap; }
+.btn:active { transform: scale(.97); }
+.btn svg { width: 22px; height: 22px; flex: none; }
+.b-wa { background: var(--wa); color: #04260f; }
+.b-blue { background: var(--blue); color: #021226; }
+.b-o { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px #39405280; }
+@media (hover: hover) { .b-wa:hover, .b-blue:hover { filter: brightness(1.08); } .b-o:hover { box-shadow: inset 0 0 0 2px var(--ink); } }
+
+.top { position: sticky; top: 0; z-index: 30; background: rgba(7, 8, 11, .88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 10px; }
+.brand b { font: 800 17px/1 var(--head); font-stretch: 118%; text-transform: uppercase; white-space: nowrap; }
+.brand small { display: block; font: 600 11.5px var(--body); color: var(--muted); margin-top: 3px; }
+.nav { display: flex; gap: 24px; font-weight: 600; font-size: 15px; }
+.nav a { text-decoration: none; color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.top .btn { min-height: 42px; padding: 0 16px; font-size: 15px; }
+@media (max-width: 880px) { .nav { display: none; } }
+@media (max-width: 760px) { .top .btn { display: none; } }
+
+/* hero */
+.hero { padding: 44px 0 60px; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 44px; align-items: center; }
+.status { display: inline-flex; align-items: center; gap: 10px; background: var(--s2); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 15px; }
+.status i { width: 10px; height: 10px; border-radius: 50%; background: var(--wa); box-shadow: 0 0 0 4px rgba(37, 211, 102, .2); }
+.status.closed i { background: var(--red); box-shadow: 0 0 0 4px rgba(227, 38, 58, .25); }
+h1 { font-size: clamp(38px, 6vw, 80px); margin: 22px 0 18px; }
+h1 em { font-style: normal; color: var(--blue); }
+.lead { color: var(--muted); font-size: 19px; max-width: 30em; margin-bottom: 26px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.facts { display: flex; flex-wrap: wrap; gap: 10px 30px; margin-top: 30px; padding: 0; list-style: none; }
+.facts b { display: block; font: 800 28px/1 var(--head); font-stretch: 118%; color: var(--ink); }
+.facts span { font-size: 14px; color: var(--muted); }
+.shots { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.shots figure { margin: 0; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); }
+.shots img { width: 100%; aspect-ratio: 9 / 14; object-fit: cover; }
+.shots figure:nth-child(2) { margin-top: 48px; }
+.tag { position: absolute; left: -14px; bottom: 34px; background: var(--red); color: #fff; font: 800 15px/1.15 var(--head); font-stretch: 118%; text-transform: uppercase; padding: 12px 16px; border-radius: 12px; transform: rotate(-4deg); box-shadow: 0 20px 40px -18px #000; }
+@media (max-width: 920px) { .hero .wrap { grid-template-columns: 1fr; } .shots { max-width: 520px; } }
+@media (max-width: 520px) { body { font-size: 16.5px; } .wrap { width: calc(100% - 32px); } .hero { padding-top: 28px; } .lead { font-size: 17.5px; } .cta .btn { flex: 1 1 100%; } .tag { left: 8px; } }
+
+section { scroll-margin-top: 72px; }
+.sec { padding: 64px 0; }
+.kick { font-size: 13.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--blue); margin-bottom: 10px; }
+h2 { font-size: clamp(32px, 5vw, 60px); }
+.sub { color: var(--muted); margin-top: 12px; max-width: 34em; }
+.head { margin-bottom: 28px; }
+
+/* servicios */
+.svc { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.card { background: var(--s1); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+.card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.card div { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card b { font: 800 18px/1.05 var(--head); font-stretch: 118%; text-transform: uppercase; }
+.card p { color: var(--muted); font-size: 14.5px; flex: 1; }
+.card button { margin-top: 8px; min-height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--s2); font-weight: 700; font-size: 15px; cursor: pointer; }
+.card button:hover { border-color: var(--blue); }
+@media (max-width: 1000px) { .svc { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 620px) { .svc { grid-template-columns: 1fr 1fr; } .card b { font-size: 16px; } }
+
+/* reserva */
+.book { display: grid; grid-template-columns: .9fr 1.1fr; gap: 14px; }
+.box { background: var(--s1); border: 1px solid var(--line); border-radius: 24px; padding: clamp(20px, 3vw, 32px); }
+.box h3 { font-size: clamp(26px, 3.2vw, 38px); margin-bottom: 10px; }
+.box p { color: var(--muted); }
+.form { display: grid; gap: 14px; }
+.lbl { font-size: 14px; font-weight: 700; color: var(--muted); margin-bottom: 8px; display: block; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt { min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--s2); font-weight: 600; cursor: pointer; }
+.opt[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #021226; }
+.opt:disabled { opacity: .35; cursor: not-allowed; }
+.inp { width: 100%; min-height: 50px; border-radius: 12px; border: 1px solid var(--line); background: var(--s2); padding: 0 14px; font-size: 16px; }
+.preview { background: #0b1f14; border: 1px solid #1c4a2e; border-radius: 16px; padding: 14px 16px; font-size: 15px; color: #c9f5d9; white-space: pre-line; }
+@media (max-width: 860px) { .book { grid-template-columns: 1fr; } }
+
+/* galería */
+.gal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.gal img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; }
+@media (max-width: 760px) { .gal { grid-template-columns: 1fr 1fr; } }
+
+/* visita */
+.visit { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.big { font: 800 clamp(30px, 4.6vw, 52px)/1 var(--head); font-stretch: 100%; white-space: nowrap; color: var(--blue); margin: 14px 0 6px; }
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 20px; }
+.days span { text-align: center; padding: 10px 0; border-radius: 10px; background: var(--s2); font-weight: 700; font-size: 14px; color: var(--muted); }
+.days span.today { background: var(--blue); color: #021226; }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+@media (max-width: 800px) { .visit { grid-template-columns: 1fr; } }
+
+.band { padding: 60px 0; text-align: center; border-top: 1px solid var(--line); }
+.band h2 { font-size: clamp(30px, 5vw, 58px); }
+.band p { color: var(--muted); margin: 14px auto 24px; max-width: 32em; }
+
+footer { padding: 30px 0 110px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+footer a { color: var(--ink); font-weight: 700; }
+.mbar { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 40; display: none; gap: 8px; }
+.mbar .btn { flex: 1; min-height: 54px; box-shadow: 0 12px 30px -10px rgba(0, 0, 0, .9); }
+@media (max-width: 760px) { .mbar { display: flex; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g></symbol>
+</svg>
+
+<div class="proposal"><b>Propuesta de página web</b> preparada por NovaPage para ELEGANT Barbershop · No es un sitio oficial</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.webp" alt="" width="150" height="150"><span><b>Elegant Barbershop</b><small>Detrás de Colina Centro</small></span></a>
+    <nav class="nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#reservar">Reservar</a><a href="#trabajos">Trabajos</a><a href="#visita">Horario y ubicación</a></nav>
+    <a class="btn b-wa" href="#reservar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar</a>
+  </div>
+</header>
+<div class="pole" aria-hidden="true"></div>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="status" id="status"><i></i><span>Abierto todos los días</span></span>
+        <h1>Elevamos <em>tu estilo</em> con el mejor servicio</h1>
+        <p class="lead">Fades, diseños, barba y trenzas detrás de Colina Centro, en la Av. Jacobo Majluta. Escoge tu servicio y reserva tu turno por WhatsApp en segundos.</p>
+        <div class="cta">
+          <a class="btn b-wa" href="#reservar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar mi turno</a>
+          <a class="btn b-o" id="mapsHero" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
+        </div>
+        <ul class="facts">
+          <li><b>9 a 10</b><span>abiertos los 7 días</span></li>
+          <li><b>37 mil</b><span>seguidores en Instagram</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure><img src="img/diseno.webp" alt="Fade con diseño de línea" width="361" height="640" fetchpriority="high"></figure>
+        <figure><img src="img/trenzas.webp" alt="Trenzas recién hechas" width="361" height="640"></figure>
+        <div class="tag">Primero Dios</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="servicios" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head"><p class="kick">Servicios</p><h2>¿Qué te hacemos hoy?</h2><p class="sub">Toca un servicio y te llevamos directo a reservar. El precio te lo confirmamos por WhatsApp.</p></div>
+      <div class="svc" id="svc">
+        <div class="card"><img src="img/fade.webp" alt="" width="361" height="640" loading="lazy"><div><b>Corte y fade</b><p>Degradado limpio a tu medida.</p><button type="button" data-s="Corte y fade">Reservar este</button></div></div>
+        <div class="card"><img src="img/diseno.webp" alt="" width="361" height="640" loading="lazy"><div><b>Diseños</b><p>Líneas y figuras con navaja.</p><button type="button" data-s="Corte con diseño">Reservar este</button></div></div>
+        <div class="card"><img src="img/barba-fade.webp" alt="" width="360" height="640" loading="lazy"><div><b>Barba</b><p>Perfilado y arreglo de barba.</p><button type="button" data-s="Barba">Reservar este</button></div></div>
+        <div class="card"><img src="img/trenzas.webp" alt="" width="361" height="640" loading="lazy"><div><b>Trenzas</b><p>Trenzas pegadas para hombre.</p><button type="button" data-s="Trenzas">Reservar este</button></div></div>
+        <div class="card"><img src="img/fade-nuca.webp" alt="" width="361" height="640" loading="lazy"><div><b>Corte oscuro</b><p>Acabado oscuro y bien definido.</p><button type="button" data-s="Corte oscuro">Reservar este</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="reservar" style="padding-top:24px">
+    <div class="wrap book">
+      <div class="box">
+        <p class="kick">Reserva rápida</p>
+        <h3>Tu turno en 3 toques</h3>
+        <p>Escoge el servicio, el día y la hora. Te abrimos WhatsApp con el mensaje listo para enviar y el barbero te confirma.</p>
+        <p style="margin-top:18px" class="preview" id="preview"></p>
+      </div>
+      <form class="box form" id="form">
+        <div><span class="lbl">Servicio</span><div class="opts" id="oS"></div></div>
+        <div><span class="lbl">Día</span><div class="opts" id="oD"></div></div>
+        <div><span class="lbl">Hora aproximada</span><div class="opts" id="oH"></div></div>
+        <div><label class="lbl" for="name">Tu nombre</label><input class="inp" id="name" autocomplete="given-name" placeholder="Ej.: Carlos"></div>
+        <button class="btn b-wa" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec" id="trabajos" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head"><p class="kick">Trabajos recientes</p><h2>Así salen de aquí</h2></div>
+      <div class="gal">
+        <img src="img/diseno.webp" alt="Fade con diseño de línea" width="361" height="640" loading="lazy">
+        <img src="img/barba-fade.webp" alt="Corte con barba perfilada" width="360" height="640" loading="lazy">
+        <img src="img/trenzas.webp" alt="Trenzas" width="361" height="640" loading="lazy">
+        <img src="img/fade.webp" alt="Fade" width="361" height="640" loading="lazy">
+        <img src="img/fade-nuca.webp" alt="Corte visto desde atrás" width="361" height="640" loading="lazy">
+        <img src="img/joven.webp" alt="Corte recién terminado" width="361" height="640" loading="lazy">
+        <img src="img/espejo.webp" alt="Cliente en el espejo de la barbería" width="482" height="640" loading="lazy">
+        <img src="img/letrero.webp" alt="Letrero luminoso de ELEGANT Barbershop" width="361" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visita" style="padding-top:24px">
+    <div class="wrap visit">
+      <div class="box">
+        <p class="kick">Horario</p>
+        <h3 id="vTitle">Abiertos todos los días</h3>
+        <div class="big">9 a. m. – 10 p. m.</div>
+        <p id="vSub">Lunes a domingo.</p>
+        <div class="days" id="days"><span>Dom</span><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span></div>
+      </div>
+      <div class="box">
+        <p class="kick">Ubicación</p>
+        <h3>Detrás de Colina Centro</h3>
+        <p>Av. Jacobo Majluta, Residencial Juan Bosch II, Santo Domingo.</p>
+        <div class="acts">
+          <a class="btn b-blue" id="mapsVisit" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
+          <a class="btn b-o" href="tel:+18097829358"><svg aria-hidden="true"><use href="#i-tel"/></svg>Llamar</a>
+          <a class="btn b-o" href="https://www.instagram.com/elegant_barbershops/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Un honor servirte</h2>
+      <p>Reserva tu turno y llega directo a la silla.</p>
+      <a class="btn b-wa" href="#reservar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar por WhatsApp</a>
+    </div>
+  </section>
+</main>
+<div class="pole" aria-hidden="true"></div>
+<footer>
+  <div class="wrap"><span>Propuesta de página web no oficial para ELEGANT Barbershop. Fotos y datos tomados de @elegant_barbershops y Google Maps el 1 de diciembre de 2026.</span><span>Diseño: <a href="https://novapage-rd.vercel.app/" target="_blank" rel="noopener">NovaPage</a></span></div>
+</footer>
+<div class="mbar"><a class="btn b-o" id="mapsBar" href="#" target="_blank" rel="noopener" style="background:var(--bg)"><svg aria-hidden="true"><use href="#i-pin"/></svg>Llegar</a><a class="btn b-wa" href="#reservar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Reservar</a></div>
+
+<script>
+const WA = '18097829358';
+const MAPS = 'https://www.google.com/maps?cid=14279101251914790043';
+const $ = s => document.querySelector(s);
+['#mapsHero', '#mapsVisit', '#mapsBar'].forEach(s => $(s).href = MAPS);
+const OPEN = 9, CLOSE = 22;
+const DAYS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+const nowRD = () => new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Santo_Domingo' }));
+const fmt = h => `${((h + 11) % 12) + 1}:00 ${h < 12 ? 'a. m.' : 'p. m.'}`;
+
+// estado en vivo
+function tick() {
+  const n = nowRD(), h = n.getHours() + n.getMinutes() / 60, d = n.getDay();
+  const open = h >= OPEN && h < CLOSE, st = $('#status');
+  st.classList.toggle('closed', !open);
+  st.lastElementChild.textContent = open ? `Abierto ahora · hasta las ${fmt(CLOSE)}` : h < OPEN ? `Cerrado · abre hoy a las ${fmt(OPEN)}` : `Cerrado · abre mañana a las ${fmt(OPEN)}`;
+  $('#vTitle').textContent = open ? 'Abiertos ahora mismo' : 'Ahora estamos cerrados';
+  $('#vSub').textContent = open ? `Hoy ${DAYS[d]} atendemos hasta las ${fmt(CLOSE)}` : `Volvemos a las ${fmt(OPEN)}. Reserva desde ya.`;
+  document.querySelectorAll('#days span').forEach((s, i) => s.classList.toggle('today', i === d));
+}
+tick(); setInterval(tick, 30000);
+
+// reserva
+const S = ['Corte y fade', 'Corte con diseño', 'Barba', 'Trenzas', 'Corte oscuro'];
+const state = { s: S[0], d: 0, h: null };
+function mk(box, items, key) {
+  box.innerHTML = '';
+  items.forEach(([v, label, dis]) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = label; b.disabled = !!dis; b.setAttribute('aria-pressed', state[key] === v); b.onclick = () => { state[key] = v; if (key === 'd') state.h = null; draw(); }; box.append(b); });
+}
+function hours() {
+  const n = nowRD(), cur = n.getHours() + n.getMinutes() / 60, out = [];
+  for (let h = OPEN; h < CLOSE; h++) out.push([h, fmt(h).replace(':00', ''), state.d === 0 && h < cur + .5]);
+  return out;
+}
+function dayLabel(k) { const n = nowRD(); n.setDate(n.getDate() + k); return k === 0 ? 'Hoy' : k === 1 ? 'Mañana' : DAYS[n.getDay()][0].toUpperCase() + DAYS[n.getDay()].slice(1); }
+function draw() {
+  mk($('#oS'), S.map(s => [s, s]), 's');
+  const today = hours().every(x => x[2]);
+  if (today && state.d === 0) state.d = 1;
+  mk($('#oD'), [0, 1, 2, 3].map(k => [k, dayLabel(k), k === 0 && today]), 'd');
+  const hs = hours(); if (state.h !== null && hs.find(x => x[0] === state.h)[2]) state.h = null;
+  mk($('#oH'), hs, 'h');
+  $('#preview').textContent = msg();
+}
+function msg() {
+  const name = $('#name').value.trim();
+  return `Hola, Elegant Barbershop.${name ? ' Soy ' + name + '.' : ''}\nQuiero reservar: ${state.s}\nDía: ${dayLabel(state.d).toLowerCase()}${state.h !== null ? '\nHora: ' + fmt(state.h) : ''}\n¿Tienen turno disponible?`;
+}
+$('#name').addEventListener('input', () => $('#preview').textContent = msg());
+$('#form').addEventListener('submit', e => { e.preventDefault(); window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg())}`, '_blank', 'noopener'); });
+$('#svc').addEventListener('click', e => { const b = e.target.closest('[data-s]'); if (!b) return; state.s = b.dataset.s; draw(); $('#reservar').scrollIntoView(); });
+draw();
+</script>
+</body>
+</html>
