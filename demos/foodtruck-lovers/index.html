@@ -84,6 +84,7 @@ h1 em { font-style: normal; color: var(--yellow); }
 .collage .c2 { right: 0; top: 0; width: 50%; height: 56%; transform: rotate(3deg); }
 .collage .c3 { right: 8%; bottom: 0; width: 46%; height: 44%; transform: rotate(-2deg); z-index: 2; }
 .sign { position: absolute; left: 2%; bottom: 26px; z-index: 3; background: var(--red); color: #fff; font: 900 20px/1 var(--head); font-stretch: 85%; text-transform: uppercase; padding: 14px 18px; border-radius: 14px; transform: rotate(-5deg); border: 3px solid var(--yellow); }
+@media (min-width: 921px) { h1 { font-size: clamp(44px, 4.3vw, 62px); } }
 @media (max-width: 920px) { .hero .wrap { grid-template-columns: 1fr; } .collage { height: 420px; max-width: 520px; width: 100%; } }
 @media (max-width: 520px) { body { font-size: 16.5px; } .wrap { width: calc(100% - 32px); } .hero { padding-top: 26px; } .lead { font-size: 17.5px; } .cta .btn { flex: 1 1 100%; } .collage { height: 360px; } }
 

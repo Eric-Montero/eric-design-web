@@ -618,8 +618,8 @@ details { border: 0; background: var(--paper); border-radius: 14px; padding: 0 2
         <p>Si tus clientes te preguntan precios y horarios por mensaje todos los días, una página les responde sola y te deja solo agendar.</p>
       </div>
       <div class="niches stagger">
-        <a class="niche niche-link" href="#demos" style="--i:0"><span><svg class="icon"><use href="#i-scissors"/></svg></span><div>Salones, uñas y barberías<small>Ver 4 demos →</small></div></a>
-        <a class="niche niche-link" href="#demo-olivo" style="--i:1"><span><svg class="icon"><use href="#i-food"/></svg></span><div>Restaurantes<small>Ver demo →</small></div></a>
+        <a class="niche niche-link" href="#demos" style="--i:0"><span><svg class="icon"><use href="#i-scissors"/></svg></span><div>Salones, uñas y barberías<small>Ver 5 demos →</small></div></a>
+        <a class="niche niche-link" href="#demo-olivo" style="--i:1"><span><svg class="icon"><use href="#i-food"/></svg></span><div>Restaurantes y food trucks<small>Ver 2 demos →</small></div></a>
         <a class="niche niche-link" href="#demo-lavanderia" style="--i:2"><span><svg class="icon"><use href="#i-shirt"/></svg></span><div>Lavanderías<small>Ver demo →</small></div></a>
         <a class="niche niche-link" href="#demo-regalos" style="--i:3"><span><svg class="icon"><use href="#i-gift"/></svg></span><div>Regalos, globos y detalles<small>Ver demo →</small></div></a>
         <div class="niche" style="--i:4"><span><svg class="icon"><use href="#i-tooth"/></svg></span><div>Clínicas y estética<small>Consultas y testimonios</small></div></div>
@@ -746,6 +746,30 @@ details { border: 0; background: var(--paper); border-radius: 14px; padding: 0 2
             <div class="demo-actions">
               <a class="btn btn-main" href="demos/party-balloons/">Abrir demo<svg class="icon"><use href="#i-arrow"/></svg></a>
               <a class="btn btn-ghost" data-wa="Hola Eric, quiero una página como la demo de regalos y globos. Mi negocio es: " href="https://wa.me/18292600023"><svg class="icon"><use href="#i-wa"/></svg>Quiero una así</a>
+            </div>
+          </div>
+        </article>
+        <article class="demo-card" id="demo-foodtruck">
+          <a class="shot-card" href="demos/foodtruck-lovers/" aria-label="Abrir demo Food Truck Lovers"><img src="img/demos/foodtruck-1200.webp" srcset="img/demos/foodtruck-640.webp 640w, img/demos/foodtruck-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 600px" width="1200" height="750" alt="Portada de la demo Food Truck Lovers" loading="lazy" decoding="async"></a>
+          <div class="dc-body">
+            <span class="pill">Food trucks · Horario en vivo y cómo llegar</span>
+            <h3>Food Truck Lovers</h3>
+            <p class="muted">Hecha para un negocio real de Santo Domingo Este, con sus fotos: dice si están abiertos ahora, muestra sus 5 trucks y la comida por tipo, y te lleva hasta allá con Google Maps.</p>
+            <div class="demo-actions">
+              <a class="btn btn-main" href="demos/foodtruck-lovers/">Abrir demo<svg class="icon"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-ghost" data-wa="Hola Eric, quiero una página como la demo de Food Truck Lovers. Mi negocio es: " href="https://wa.me/18292600023"><svg class="icon"><use href="#i-wa"/></svg>Quiero una así</a>
+            </div>
+          </div>
+        </article>
+        <article class="demo-card" id="demo-elegant">
+          <a class="shot-card" href="demos/elegant-barbershop/" aria-label="Abrir demo ELEGANT Barbershop"><img src="img/demos/elegant-1200.webp" srcset="img/demos/elegant-640.webp 640w, img/demos/elegant-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 600px" width="1200" height="750" alt="Portada de la demo ELEGANT Barbershop" loading="lazy" decoding="async"></a>
+          <div class="dc-body">
+            <span class="pill">Barbería · Reserva por WhatsApp en 3 toques</span>
+            <h3>ELEGANT Barbershop</h3>
+            <p class="muted">Hecha para una barbería real detrás de Colina Centro, con sus fotos: el cliente escoge servicio, día y hora, y le llega el mensaje listo por WhatsApp. Con horario en vivo.</p>
+            <div class="demo-actions">
+              <a class="btn btn-main" href="demos/elegant-barbershop/">Abrir demo<svg class="icon"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn-ghost" data-wa="Hola Eric, quiero una página como la demo de ELEGANT Barbershop. Mi negocio es: " href="https://wa.me/18292600023"><svg class="icon"><use href="#i-wa"/></svg>Quiero una así</a>
             </div>
           </div>
         </article>
@@ -897,7 +921,7 @@ details { border: 0; background: var(--paper); border-radius: 14px; padding: 0 2
         <div class="field"><label for="f-name">Tu nombre</label><input id="f-name" name="name" autocomplete="name" placeholder="Ej.: María Pérez" required aria-required="true" maxlength="60"><span class="err" id="e-name" aria-live="polite"></span></div>
         <div class="field"><label for="f-biz">Nombre del negocio</label><input id="f-biz" name="biz" autocomplete="organization" placeholder="Ej.: Salón Bella" required aria-required="true" maxlength="60"><span class="err" id="e-biz" aria-live="polite"></span></div>
         <div class="field"><label for="f-type">Tipo de negocio</label>
-          <select id="f-type" name="type" required aria-required="true"><option value="" selected disabled>Escoge uno</option><option>Salón o barbería</option><option>Restaurante</option><option>Lavandería</option><option>Regalos o decoraciones</option><option>Clínica o estética</option><option>Renta vacacional</option><option>Gimnasio o entrenador</option><option>Dealer o rent-a-car</option><option>Otro</option></select><span class="err" id="e-type" aria-live="polite"></span></div>
+          <select id="f-type" name="type" required aria-required="true"><option value="" selected disabled>Escoge uno</option><option>Salón o barbería</option><option>Restaurante o food truck</option><option>Lavandería</option><option>Regalos o decoraciones</option><option>Clínica o estética</option><option>Renta vacacional</option><option>Gimnasio o entrenador</option><option>Dealer o rent-a-car</option><option>Otro</option></select><span class="err" id="e-type" aria-live="polite"></span></div>
         <div class="field"><label for="f-plan">Plan que te interesa</label>
           <select id="f-plan" name="plan"><option selected>Todavía no sé</option><option>Básico</option><option>Pro</option><option>Premium</option></select></div>
         <div class="field full"><label for="f-msg">¿Qué te gustaría que tenga tu página? (opcional)</label><textarea id="f-msg" name="msg" placeholder="Ej.: precios, fotos de mis trabajos y que me agenden por WhatsApp"></textarea></div>
@@ -1065,7 +1089,9 @@ details { border: 0; background: var(--paper); border-radius: 14px; padding: 0 2
       { href: 'demos/nacar/', name: 'Nácar Nail Studio', tab: 'Uñas' },
       { href: 'demos/olivo/', name: 'Olivo · Cocina & Bar', tab: 'Restaurante' },
       { href: 'demos/lavanderia/', name: 'Espuma Lavandería', tab: 'Lavandería' },
-      { href: 'demos/party-balloons/', name: 'Fiesta De Globos By Evelin', tab: 'Regalos y globos' }
+      { href: 'demos/party-balloons/', name: 'Fiesta De Globos By Evelin', tab: 'Regalos y globos' },
+      { href: 'demos/foodtruck-lovers/', name: 'Food Truck Lovers', tab: 'Food trucks' },
+      { href: 'demos/elegant-barbershop/', name: 'ELEGANT Barbershop', tab: 'Barbería ELEGANT' }
     ];
     var tabs = document.getElementById('tryTabs'), frameEl = document.getElementById('tryFrame'), open = document.getElementById('tryOpen'), loaded = false, cur = 0;
     if (!tabs) return;
