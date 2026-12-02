@@ -44,6 +44,11 @@
       "source": "/elegant",
       "destination": "/demos/elegant-barbershop/",
       "permanent": false
+    },
+    {
+      "source": "/dani",
+      "destination": "/demos/daniela-amador/",
+      "permanent": false
     }
   ]
 }
