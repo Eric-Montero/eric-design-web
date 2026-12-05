@@ -1,0 +1,11 @@
+# Créditos de fotos (Unsplash, licencia Unsplash)
+- clasica.webp — Giorgi Iremadze — https://unsplash.com/photos/5ZR4DxAG3RQ
+- smash.webp — Eiliv Aceron — https://unsplash.com/photos/pu6b4yIlQF4
+- ahumada.webp — amirali mirhashemian — https://unsplash.com/photos/88YAXjnpvrM
+- chimi.webp — amirali mirhashemian — https://unsplash.com/photos/sc5sTPMrVfk
+- crispy.webp — Tomi Saputra — https://unsplash.com/photos/AUans2OhgQk
+- papas.webp — Mitchell Luo — https://unsplash.com/photos/ChXHveqrb28
+- aros.webp — Esperanza Doronila — https://unsplash.com/photos/4FO9vox0T7M
+- batida.webp — Victor Rutka — https://unsplash.com/photos/4FujjkcI40g
+- limonada.webp — Laura Chouette — https://unsplash.com/photos/TecD-1MTMiE
+- local.webp — Jerry Wei — https://unsplash.com/photos/ZZrH3E0Hy0c
