@@ -446,7 +446,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmt=n=>'RD$'+Math.round(n).toLocaleString('es-DO');
 const P=new URLSearchParams(location.search); const BIZ=P.get('vista')==='negocio';
 const WA='18095550147'; // número de ejemplo
-const DOZ=12, CUPO=40, TRAVEL=36000; // demo acelerada: 36 s de recorrido = ~25 min
+const DOZ=12, CUPO=40, TRAVEL=new URLSearchParams(location.search).get('rapido')?14000:36000; // demo acelerada: 36 s de recorrido = ~25 min
 const MENU=[
  {id:'cerdo',name:'Pastel de cerdo',img:'cerdo.webp',u:90,d:1000,tag:'El más pedido',desc:'Masa de guineo verde y yautía con cerdo guisado, aceitunas y alcaparras.'},
  {id:'pollo',name:'Pastel de pollo',img:'pollo.webp',u:85,d:950,tag:'',desc:'Pollo guisado con ají, cebolla y un toque de sazón criollo.'},
