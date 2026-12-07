@@ -49,6 +49,16 @@
       "source": "/dani",
       "destination": "/demos/daniela-amador/",
       "permanent": false
+    },
+    {
+      "source": "/pasteles",
+      "destination": "/demos/pasteles/",
+      "permanent": false
+    },
+    {
+      "source": "/pasteles-negocio",
+      "destination": "/demos/pasteles/?vista=negocio",
+      "permanent": false
     }
   ]
 }
